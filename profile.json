@@ -1,0 +1,77 @@
+{
+  "username": "Rana-Khizar",
+  "name": "Hafiz Khizar Hayat",
+  "accent": "#00ff9c",
+  "roles": [
+    "AI & Cybersecurity student",
+    "Python",
+    "React"
+  ],
+  "chips": [
+    "@Rana-Khizar",
+    "Master's at ESIEE Paris"
+  ],
+  "headlines": [
+    "Finding the threats before attackers do.",
+    "Security built in, not added at the end.",
+    "Studying cybersecurity and AI at ESIEE Paris."
+  ],
+  "about": "I'm a master's student in Cyber Security and Artificial Intelligence at ESIEE Paris, France. I focus on application security and DevSecOps: STRIDE threat modelling, risk analysis, strict input validation, and automated tests in CI. In the Taskboard API, I wrote the threat table, the first security notes and the validation rules.",
+  "now": "learning DevSecOps by securing a FastAPI project.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/khizar-rana",
+      "url": "https://www.linkedin.com/in/khizar-rana/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "All my repos",
+      "url": "https://github.com/Rana-Khizar?tab=repositories"
+    }
+  ],
+  "work_subtitle": "selected projects",
+  "projects": [
+    {
+      "repo": "Electricity-Consumption",
+      "description": "Clusters, classifies and forecasts home energy use from Enedis open data.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Taskboard",
+      "url": "https://github.com/AbdoulArdoo/Taskboard",
+      "description": "Contributor: tests, CI and threat model for a FastAPI task manager.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Ayra-Bucket",
+      "description": "Company website with home, stores, team and about sections, in React.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Medical_Store_Management",
+      "description": "Medicine stock manager in C++, using linked lists and CSV files.",
+      "language": "C++",
+      "language_color": "#f34b7d"
+    }
+  ],
+  "tools": [
+    "py",
+    "sklearn",
+    "fastapi",
+    "react",
+    "ts",
+    "js",
+    "tailwind",
+    "bootstrap",
+    "cpp",
+    "html",
+    "css",
+    "githubactions"
+  ]
+}
